@@ -1,0 +1,227 @@
+@media screen and (max-width: 1024px) {
+/* .home {
+        flex-direction:column;
+        gap: 20px;
+        height: 100vh;
+        padding: 40px 20px;
+        text-align: center
+} */
+
+.home .main .para {
+        font-size: 45px
+}
+
+.home .text .span1 {
+        font-size: 50px
+}
+
+.home a,.home p {
+        font-size: 18px
+}
+
+.home a {
+        padding: 12px 30px
+}
+
+    .img {
+        height: 300px;
+        width: 300px
+    }
+     .home .main a {
+        font-size: 20px;
+        padding: 10px 25px;
+    }
+
+   .scroll .arrow {
+        border-bottom: 3px solid #000;
+        border-right: 3px solid #000;
+        height: 25px;
+        width: 25px
+    }
+}
+@media screen and (max-width: 768px) {
+    .home{
+        flex-direction: column;
+        gap: 20px;
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+        flex-wrap: nowrap;
+        display: flex;
+    }
+    .home .main{
+        flex-wrap: wrap;
+        gap: 20px;
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+    .menu-icon .a-link-open{
+        background:#f5df4e;
+        box-shadow: 0 4px 6px 0 #0003 transparent;
+        flex-direction: column;
+        left: 0%;
+        position: absolute;
+        text-align: center;
+        padding: 20px 0%;
+        top: 60px;
+        width: 100%;
+    } 
+    .home .main .para {
+        font-size: 25px;
+        display: grid;
+
+    }
+    .home .text .span1 {
+      font-size: 22px;
+      margin:20px 100px;
+    }
+    .home .main .para1 {
+        font-size: 16px;
+        /* text-align: center; */
+        margin: 16px 0px;
+    }
+    .img {
+        height: 250px;
+        width: 250px;
+        text-align: center;
+    }
+    .home .main a {
+        font-size: 20px;
+        padding: 10px 25px;
+    }
+    .home .a{
+        padding: 40px 0px;
+    }
+
+    .scroll .arrow {
+        border-bottom: 3px solid #000;
+        border-right: 3px solid #000;
+        height: 20px;
+        width: 20px;
+        margin-top: 25px;
+        margin-left: 20px;
+    }
+    .info{
+        justify-content: normal;
+    }
+}
+@media screen and (max-width: 1024px) {
+     .home .main a {
+        font-size: 20px;
+        padding: 10px 25px;
+    }
+}
+@media screen and (max-width: 768px) {
+  .about .aboutme{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+    }
+    .about .summary .detail{
+        gap: 1,05%;
+    }
+    .about .cont{
+        width: 100%;
+        margin: 0px 20px;
+        margin-bottom: 50px;
+
+    }
+    .about .year{
+      margin-top: -20px;
+      margin-bottom:30px; 
+      margin-left: -20px;
+      display: block;
+      justify-self: center;
+    }
+    .about .year p{
+      justify-content: center;
+    }
+    .about .year .exp{
+      text-align: center;
+      padding-left: 50px;
+      padding-bottom: 20px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .resumecon {
+        width:90%;
+        padding: 1% 10%;
+    }
+    .resume .header{
+        font-size: 40px;
+        font-weight: 600;
+        text-align: center;
+    }
+}
+@media screen and (max-width: 768px) {
+    .blogs .blogs-card .card{
+        width:90%;
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    .blogs .blogs-card .card h3{
+        color: #444; 
+        font-size: 22px;
+        margin: 10px 0;
+    }
+    .blogs .blogs-card .card p{
+        font-size: 16px;
+        color: #666;
+        padding: 0% 10px;
+    }
+}
+@media screen and (max-width: 768px) {
+    .skill-con {
+        width:100%;
+    }
+    /* .skill .btn-resum{
+        margin-left: -200px;
+    } */
+}
+@media screen and (max-width: 768px) {
+    .footer section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer section article {
+        margin-bottom: 15px;
+    }
+}
+@media screen and (max-width: 768px) {
+    body,html {
+        overflow-x:hidden;
+        width: 100%
+    }
+}
+/* Mobile styles */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .a-link {
+    display: none;
+    flex-direction: column;
+    /* gap: 20px; */
+    padding: 15px;
+    background-color: #f5df4e;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    /* z-index: 999; */
+    /* transition: all 0.5s ease-in-out; */
+  }
+  .a-link a{
+    font-size: 20px;
+  }
+
+  /* Show menu when checkbox is checked */
+  #menu-toggle:checked + .menu-icon + #nav .a-link {
+    display: flex;
+  }
+}
