@@ -1,7 +1,7 @@
 // src/data/portfolioData.js
 import project1 from '../assets/image/project1.png'
 import project2 from '../assets/image/project2.png'
-// import project3 from '../assets/image/project3.png'
+import project3 from '../assets/image/project3.png'
 
 export const personalInfo = {
   name: 'Arun K',
@@ -128,7 +128,7 @@ export const projects = [
     gradient: 'from-pink-500 to-rose-500',
     github: '#',
     demo: '#',
-    screenshot: 'project3.pneg',
+    screenshot: project3,
     features: ['Label tracking & management', 'Mirakl-SRP integration', 'Real-time data flow', 'Reusable components'],
   },
 ];
