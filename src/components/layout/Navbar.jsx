@@ -46,16 +46,11 @@ const Navbar = () => {
             className="flex items-center gap-2 group"
             whileHover={{ scale: 1.03 }}
           >
-            <div
-              className="w-9 h-9 rounded-lg flex items-center justify-center text-sm font-bold"
-              style={{
-                background: 'linear-gradient(135deg, #6c63ff, #00d4ff)',
-                fontFamily: 'Syne',
-                color: '#fff',
-              }}
-            >
-              AK
-            </div>
+            <img
+              src="/logo.png"
+              alt="Arun K Logo"
+              className="w-9 h-9 rounded-lg object-cover"
+            />
             <span
               className="text-base font-semibold"
               style={{ fontFamily: 'Syne', color: '#e2e2f0' }}
